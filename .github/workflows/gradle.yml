@@ -17,7 +17,7 @@ jobs:
 
       - name: Cache Gradle
         id: cache-gradle
-        uses: actions/cache@v1
+        uses: actions/cache@v6
         with:
           path: ~/.gradle
           key: ${{ runner.os }}-gradle
@@ -52,7 +52,7 @@ jobs:
 
       - name: Cache Gradle
         id: cache-gradle
-        uses: actions/cache@v1
+        uses: actions/cache@v6
         with:
           path: ~/.gradle
           key: ${{ runner.os }}-gradle
@@ -96,7 +96,7 @@ jobs:
         with:
           node-version: "16.x"
 
-      - uses: actions/cache@v1
+      - uses: actions/cache@v6
         with:
           path: ~/.npm
           key: ${{ runner.os }}-node-${{ hashFiles('**/yarn.lock') }}
@@ -104,7 +104,7 @@ jobs:
             ${{ runner.os }}-node-
       - name: Cache Gradle
         id: cache-gradle
-        uses: actions/cache@v1
+        uses: actions/cache@v6
         with:
           path: ~/.gradle
           key: ${{ runner.os }}-gradle
